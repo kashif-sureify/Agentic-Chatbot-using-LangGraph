@@ -1,0 +1,4 @@
+1. Check long term memory using some DB like SQLAlchemy or Postgres
+2. Cache agents
+3. Speech to text 
+4. Upload photos using multi-modal, ai photo generator
